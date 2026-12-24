@@ -9,7 +9,7 @@ needs nothing beyond Python's standard library.
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.10 or newer
 - A UniFi console running UniFi Protect, reachable from the machine running the tool
 - A UniFi Protect API key
 - A doorbell with an LCD screen that supports custom images, for example the
